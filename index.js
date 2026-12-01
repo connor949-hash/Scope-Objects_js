@@ -15,12 +15,12 @@ function modifyVariables() {
   try {
     localCount += 5;
   } catch (error) {
-    console.log("Inside modifyVariables - failed to modify localCount:", error.message);
+    console.log("failed to modify", error.message);
   }
 }
 
 modifyVariables();
-console.log("After modifyVariables - globalCount outside functions:", globalCount);
+console.log("After", globalCount);
 
 // TODO: Create a Student constructor function
 function Student(firstName, lastName, age, eye) {
